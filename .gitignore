@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE and editor folders
+.vscode/
+.idea/
+.project
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Uvicorn reload files (if used)
+reload/
+
+# Sensitive files (add more as needed)
+.env*
